@@ -1,0 +1,37 @@
+Create an app with Node & Express for an Ecommerce company it should have the following routes
+Use ES6 and Typescript types where necessary :
+
+            /about - Company story and mission.
+
+            /contact - Support information and contact form.
+
+            /faq - Answers to common questions regarding shipping and returns.
+
+            /terms - Terms of Service and Privacy Policy (crucial for e-commerce).
+
+
+            to handle fallbacks :
+
+            should also handle - any routes not handled with 404 page
+
+            should also handle server errors - with a 500 page
+
+
+            Other instructions:
+
+            - send right staus codes in the 'ServerResponse' to the Browsers response headers
+
+            - use handlebars as your templating engines and serve /about,/contact,/faq,/terms as 'Partials' with a .hbs extension
+
+            - A master page known as 'homepage.hbs' can also be provided to accomodate the partials of handlebars.
+
+            - write a test in jest to test your routes response parameters.
+                  - length should be 1
+                  - value should be strings eg -  'about' or 'contact'
+
+            - npm run mytest - should run the test (add appropriate aliases in package.json to initiate jest)
+
+            - write command in jest to initiate code coverage in a readme.txt file
+
+
+            Note - please dont spend time in desiging layout some text in the above .hbs files will do.
